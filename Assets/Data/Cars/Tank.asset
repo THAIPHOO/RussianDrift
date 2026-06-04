@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b76dea5bdbdc9485b88c78560fb2df7d, type: 3}
+  m_Name: Tank
+  m_EditorClassIdentifier: Assembly-CSharp::CarData
+  carName: tank
+  preview: {fileID: 0}
+  prefab: {fileID: 100010, guid: 38b49695fc0a4418bbc350f2366660c5, type: 3}
+  maxSpeed: 48.4
+  acceleration: 2.4
+  maxSteerAngle: 46.3
+  driftFriction: 0.116
+  gripFriction: 0.792
+  driftForce: 2.47
